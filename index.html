@@ -42,7 +42,7 @@
       "image": "https://icybrowstudio.com/images/logo.png",
       "telephone": "+971585893789",
       "email": "icybrowstudio@gmail.com",
-      "priceRange": "AED 488 - AED 1,288",
+      "priceRange": "AED 488 - AED 2,500",
       "currenciesAccepted": "AED",
       "paymentAccepted": "Cash, Bank Transfer, Credit Card, Tabby (Buy Now Pay Later)",
       "address": {
@@ -79,7 +79,17 @@
               "name": "PhiBrows Microblading",
               "description": "Consultation, brow mapping, custom pigment selection, numbing, full procedure and personalized aftercare."
             },
-            "price": "588",
+            "price": "988",
+            "priceCurrency": "AED"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Nano Brows",
+              "description": "Natural-looking machine hair strokes for soft, airy definition and effortless symmetry."
+            },
+            "price": "988",
             "priceCurrency": "AED"
           },
           {
@@ -109,7 +119,7 @@
               "name": "Premium Microblading",
               "description": "Our most exclusive brow experience with refined mapping and custom finishing."
             },
-            "price": "1288",
+            "price": "2500",
             "priceCurrency": "AED"
           }
         ]
@@ -333,7 +343,7 @@ section{padding:104px 0;position:relative}
   .lightbox-comparison{grid-template-columns:1fr;gap:12px}
 }
 /* PRICING */
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
 .card{
   background:#fff;border:1px solid var(--line);border-radius:24px;padding:38px 32px;
   display:flex;flex-direction:column;gap:14px;position:relative;
@@ -578,6 +588,7 @@ form.bform{
 .field.has-error :is(input,select,textarea){border-color:#c84b31;background:#fef7f6}
 .field.has-error .slots{outline:1.5px dashed #c84b31;border-radius:12px;padding:4px}
 #formMsg{grid-column:1/-1;font-size:14px;color:var(--gold-d);min-height:20px}
+.booking-policy-note{grid-column:1/-1;font-size:13px;line-height:1.55;color:var(--muted);background:var(--cream);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:2px 0 0}
 /* FOOTER */
 footer{background:var(--ink);color:#cfc9c0;padding:64px 0 32px}
 footer .cols{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:40px}
@@ -766,12 +777,19 @@ html[dir="rtl"] .premium .badge{left:auto;right:30px}
   <div class="shead"><span class="kicker">investment</span><h2>Pricing Details</h2>
   <p>Choose the brow experience that best matches your goals — from our signature premium service to essential touch‑ups.</p></div>
   <div class="cards">
-    <div class="card feat reveal"><span class="badge">Introductory Offer</span>
+    <div class="card reveal">
       <h3>PhiBrows Microblading</h3><span class="dur">3‑hour session</span>
       <p>Consultation, brow mapping, custom pigment selection, numbing, full procedure and personalized aftercare.</p>
-      <div class="price">AED 588<span class="was">AED 988</span></div>
-      <div class="tabby-split">or 4 interest-free payments of <b>AED 147</b> with <img class="tabby-logo" src="images/tabby.svg" alt="Tabby"></div>
-      <button class="btn ghost" data-service="PhiBrows Microblading (Intro AED 588)">Book This</button>
+      <div class="price">AED 988</div>
+      <div class="tabby-split">or 4 interest-free payments of <b>AED 247</b> with <img class="tabby-logo" src="images/tabby.svg" alt="Tabby"></div>
+      <button class="btn ghost" data-service="PhiBrows Microblading (AED 988)">Book This</button>
+    </div>
+    <div class="card reveal">
+      <h3>Nano Brows</h3><span class="dur">3‑hour session</span>
+      <p>Natural-looking machine hair strokes for soft, airy definition and effortless symmetry.</p>
+      <div class="price">AED 988</div>
+      <div class="tabby-split">or 4 interest-free payments of <b>AED 247</b> with <img class="tabby-logo" src="images/tabby.svg" alt="Tabby"></div>
+      <button class="btn ghost" data-service="Nano Brows (AED 988)">Book This</button>
     </div>
     <div class="card reveal">
       <h3>Perfecting Touch‑Up</h3><span class="dur">1.5–2 h · 4–8 weeks later</span>
@@ -787,16 +805,16 @@ html[dir="rtl"] .premium .badge{left:auto;right:30px}
       <div class="tabby-split">or 4 interest-free payments of <b>AED 197</b> with <img class="tabby-logo" src="images/tabby.svg" alt="Tabby"></div>
       <button class="btn ghost" data-service="Annual Color Refresh (AED 788)">Book This</button>
     </div>
-    <div class="card premium reveal"><span class="badge">Signature Service · Limited Time Offer</span>
+    <div class="card premium reveal"><span class="badge">Signature Service</span>
       <div class="premium-copy">
         <h3>Premium Microblading</h3><span class="dur">Our most exclusive brow experience</span>
         <p>An elevated brow experience with extra precision, customization and attention to detail. Includes a more personalized brow design, refined mapping, premium pigment selection and enhanced finishing for a truly luxurious result.</p>
         <p>For clients who want an extra level of detail and exclusivity.</p>
       </div>
       <div class="premium-side">
-        <div class="price">AED 1,288<span class="was">AED 2,500</span></div>
-        <div class="tabby-split tabby-premium">or 4 interest-free payments of <b>AED 322</b> with <img class="tabby-logo" src="images/tabby.svg" alt="Tabby"></div>
-        <button class="btn" data-service="Premium Microblading (Promo AED 1288)">Book Premium</button>
+        <div class="price">AED 2,500</div>
+        <div class="tabby-split tabby-premium">or 4 interest-free payments of <b>AED 625</b> with <img class="tabby-logo" src="images/tabby.svg" alt="Tabby"></div>
+        <button class="btn" data-service="Premium Microblading (AED 2500)">Book Premium</button>
       </div>
     </div>
   </div>
@@ -899,6 +917,7 @@ html[dir="rtl"] .premium .badge{left:auto;right:30px}
   <details class="reveal"><summary>How long does healing take?</summary><p>Surface healing takes about 7–14 days. The pigment softens and settles into its final shade over 4–6 weeks, which is why the perfecting touch‑up is scheduled 4–8 weeks after your first session.</p></details>
   <details class="reveal"><summary>How long do results last?</summary><p>Typically 1–2 years depending on skin type, lifestyle and aftercare. An annual color refresh keeps your brows looking soft and defined.</p></details>
   <details class="reveal"><summary>How should I prepare?</summary><p>Avoid alcohol, caffeine and blood thinners 24 hours before, and skip waxing/tweezing a week prior. Full pre‑care instructions are sent after booking.</p></details>
+  <details class="reveal"><summary>What is your booking &amp; rescheduling policy?</summary><p>A non-refundable AED 100 booking reservation fee is required to secure your appointment. Rescheduling is only permitted at least 48 hours before your scheduled appointment.</p></details>
 
   <div class="healing-card reveal">
     <div class="healing-header">
@@ -971,6 +990,7 @@ html[dir="rtl"] .premium .badge{left:auto;right:30px}
     <div class="row">✉️ <b>icybrowstudio@gmail.com</b></div>
     <div class="row">🕙 <b>Tue–Sun · 10:00–20:00</b></div>
     <div class="row">💳 <b>Cash, Card, Transfer, or Tabby (Split in 4)</b></div>
+    <div class="row">📌 <span><b>Booking Policy:</b> Non-refundable AED 100 reservation fee required · Rescheduling only 48+ hours before appointment</span></div>
     <div class="cta" style="justify-content:flex-start;margin-top:22px">
       <a class="btn wa" href="https://wa.me/971585893789" target="_blank" rel="noopener">WhatsApp</a>
       <a class="btn ghost" href="https://www.instagram.com/icy.brow.studio" target="_blank" rel="noopener">Instagram</a>
@@ -985,8 +1005,9 @@ html[dir="rtl"] .premium .badge{left:auto;right:30px}
     <div class="field full"><label for="service">Service *</label>
       <select id="service" required>
         <option value="">Select a service…</option>
-        <option value="Premium Microblading (Promo AED 1288)">Premium Microblading (Promo AED 1,288 · Regular AED 2,500)</option>
-        <option value="PhiBrows Microblading (Intro AED 588)">PhiBrows Microblading (Intro AED 588)</option>
+        <option value="Premium Microblading (AED 2500)">Premium Microblading (AED 2,500)</option>
+        <option value="PhiBrows Microblading (AED 988)">PhiBrows Microblading (AED 988)</option>
+        <option value="Nano Brows (AED 988)">Nano Brows (AED 988)</option>
         <option value="1-Month Perfecting Touch-Up (AED 488)">1-Month Perfecting Touch-Up (AED 488)</option>
         <option value="Annual Color Refresh (AED 788)">Annual Color Refresh (AED 788)</option>
       </select></div>
@@ -994,6 +1015,7 @@ html[dir="rtl"] .premium .badge{left:auto;right:30px}
     <div class="field"><label>Preferred Time *</label>
       <div class="slots" id="slots"></div><input type="hidden" id="time"></div>
     <div class="field full"><label for="notes">Notes (optional)</label><textarea id="notes" rows="3" placeholder="Anything we should know?"></textarea></div>
+    <p class="booking-policy-note">A non-refundable AED 100 booking reservation fee is required to confirm your slot. Rescheduling is only allowed at least 48 hours before your appointment.</p>
     <p id="formMsg"></p>
     <div class="field full"><button class="btn" type="submit" style="width:100%">Send Booking via WhatsApp</button></div>
   </form>
@@ -1266,8 +1288,9 @@ $('#bform').addEventListener('submit',e=>{
   }
   const isArabic=IcyI18n.language==='ar';
   const arabicServices={
-    'Premium Microblading (Promo AED 1288)':'المايكروبليدنج الفاخر (عرض 1,288 درهم · الأصلي 2,500 درهم)',
-    'PhiBrows Microblading (Intro AED 588)':'مايكروبليدنج PhiBrows (عرض تمهيدي 588 درهم)',
+    'Premium Microblading (AED 2500)':'المايكروبليدنج الفاخر (2,500 درهم)',
+    'PhiBrows Microblading (AED 988)':'مايكروبليدنج PhiBrows (988 درهم)',
+    'Nano Brows (AED 988)':'نانو براوز (988 درهم)',
     '1-Month Perfecting Touch-Up (AED 488)':'جلسة تحسين بعد شهر (488 درهم)',
     'Annual Color Refresh (AED 788)':'تجديد اللون السنوي (788 درهم)'
   };

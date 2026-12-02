@@ -209,8 +209,8 @@ html[lang="ar"] .share-box{text-align:right}
         <div class="share-content-col">
           <span class="share-kicker">spread the love 💕</span>
           <h3>Share with a Friend</h3>
-          <p>Know a sister or friend who dreams of perfect, natural brows? Share Icy Brow Studio directly on WhatsApp so they can explore our AED 588 introductory offer.</p>
-          <a class="btn wa share-btn" id="shareBtn" href="https://api.whatsapp.com/send?text=Hey!%20I%20just%20booked%20my%20microblading%20at%20Icy%20Brow%20Studio%20in%20Abu%20Dhabi%20%F0%9F%92%95%20Check%20out%20their%20intro%20offer:%20https://icybrowstudio.com/" target="_blank" rel="noopener">
+          <p>Know a sister or friend who dreams of perfect, natural brows? Share Icy Brow Studio directly on WhatsApp so they can explore our natural brow services.</p>
+          <a class="btn wa share-btn" id="shareBtn" href="https://api.whatsapp.com/send?text=Hey!%20I%20just%20booked%20my%20microblading%20at%20Icy%20Brow%20Studio%20in%20Abu%20Dhabi%20%F0%9F%92%95%20Check%20out%20their%20services:%20https://icybrowstudio.com/" target="_blank" rel="noopener">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.4 14.1c-.2.7-1.3 1.3-1.9 1.4-.5.1-1.1.2-3.6-.8-3-1.2-4.9-4.3-5.1-4.5-.1-.2-1.2-1.6-1.2-3.1s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.3.6-.7.9-.5 1.2.7 1.2 1.6 2 2.8 2.6.3.2.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l2 1c.3.2.5.3.6.4.1.2.1.8-.1 1.4Z"/></svg>
             <span>Share on WhatsApp</span>
           </a>
@@ -241,8 +241,8 @@ document.getElementById('yr').textContent = new Date().getFullYear();
 const updateShareLink = () => {
   const isArabic = window.IcyI18n && IcyI18n.language === 'ar';
   const shareMsg = isArabic
-    ? 'مرحباً! لقد قمت بحجز موعد مايكروبليدنج في Icy Brow Studio بأبوظبي 💕 شاهدي العرض والنتائج هنا: https://icybrowstudio.com/'
-    : 'Hey! I just booked my microblading at Icy Brow Studio in Abu Dhabi 💕 Check out their intro offer: https://icybrowstudio.com/';
+    ? 'مرحباً! لقد قمت بحجز موعد في Icy Brow Studio بأبوظبي 💕 شاهدي خدماتهم ونتائجهم هنا: https://icybrowstudio.com/'
+    : 'Hey! I just booked my appointment at Icy Brow Studio in Abu Dhabi 💕 Check out their services: https://icybrowstudio.com/';
   const btn = document.getElementById('shareBtn');
   if (btn) {
     btn.href = 'https://api.whatsapp.com/send?text=' + encodeURIComponent(shareMsg);
